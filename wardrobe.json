@@ -1,0 +1,2476 @@
+{
+  "categories": [
+    "Dresses",
+    "Tops",
+    "Bottoms",
+    "Shoes",
+    "Hair"
+  ],
+  "items": [
+    {
+      "id": "pink-glitter-princess-gown",
+      "name": "Pink Glitter Princess Gown",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/rose-garden-dress.png",
+      "thumbnail": "assets/clothes/rose-garden-thumbnail.png",
+      "position": {
+        "x": -3,
+        "y": 17,
+        "scale": 100
+      }
+    },
+    {
+      "id": "lavender-moonlight",
+      "name": "Lavender Moonlight",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/lavender-moonlight.png",
+      "thumbnail": "assets/clothes/lavender-moonlight-thumbnail.png",
+      "position": {
+        "x": -3,
+        "y": 17,
+        "scale": 100
+      }
+    },
+    {
+      "id": "sapphire-snowflake",
+      "name": "Sapphire Snowflake",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/sapphire-snowflake.png",
+      "thumbnail": "assets/clothes/sapphire-snowflake-thumbnail.png",
+      "position": {
+        "x": -3,
+        "y": 17,
+        "scale": 100
+      }
+    },
+    {
+      "id": "emerald-garden",
+      "name": "Emerald Garden",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/emerald-garden.png",
+      "thumbnail": "assets/clothes/emerald-garden-thumbnail.png",
+      "position": {
+        "x": -3,
+        "y": 17,
+        "scale": 100
+      }
+    },
+    {
+      "id": "ruby-royale",
+      "name": "Ruby Royale",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/ruby-royale.png",
+      "thumbnail": "assets/clothes/ruby-royale-thumbnail.png",
+      "position": {
+        "x": -3,
+        "y": 17,
+        "scale": 100
+      }
+    },
+    {
+      "id": "champagne-gold",
+      "name": "Champagne Gold",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/champagne-gold.png",
+      "thumbnail": "assets/clothes/champagne-gold-thumbnail.png",
+      "position": {
+        "x": -3,
+        "y": 17,
+        "scale": 100
+      }
+    },
+    {
+      "id": "midnight-amethyst",
+      "name": "Midnight Amethyst",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/midnight-amethyst.png",
+      "thumbnail": "assets/clothes/midnight-amethyst-thumbnail.png",
+      "position": {
+        "x": -3,
+        "y": 17,
+        "scale": 100
+      }
+    },
+    {
+      "id": "peach-blossom",
+      "name": "Peach Blossom",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/peach-blossom.png",
+      "thumbnail": "assets/clothes/peach-blossom-thumbnail.png",
+      "position": {
+        "x": -3,
+        "y": 17,
+        "scale": 100
+      }
+    },
+    {
+      "id": "mint-fairy",
+      "name": "Mint Fairy",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/mint-fairy.png",
+      "thumbnail": "assets/clothes/mint-fairy-thumbnail.png",
+      "position": {
+        "x": -3,
+        "y": 17,
+        "scale": 100
+      }
+    },
+    {
+      "id": "ocean-teal",
+      "name": "Ocean Teal",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/ocean-teal.png",
+      "thumbnail": "assets/clothes/ocean-teal-thumbnail.png",
+      "position": {
+        "x": -3,
+        "y": 17,
+        "scale": 100
+      }
+    },
+    {
+      "id": "buttercup-yellow",
+      "name": "Buttercup Yellow",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/buttercup-yellow.png",
+      "thumbnail": "assets/clothes/buttercup-yellow-thumbnail.png",
+      "position": {
+        "x": -3,
+        "y": 17,
+        "scale": 100
+      }
+    },
+    {
+      "id": "coral-sunset",
+      "name": "Coral Sunset",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/coral-sunset.png",
+      "thumbnail": "assets/clothes/coral-sunset-thumbnail.png",
+      "position": {
+        "x": -3,
+        "y": 17,
+        "scale": 100
+      }
+    },
+    {
+      "id": "royal-navy",
+      "name": "Royal Navy",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/royal-navy.png",
+      "thumbnail": "assets/clothes/royal-navy-thumbnail.png",
+      "position": {
+        "x": -3,
+        "y": 17,
+        "scale": 100
+      }
+    },
+    {
+      "id": "lilac-silver",
+      "name": "Lilac Silver",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/lilac-silver.png",
+      "thumbnail": "assets/clothes/lilac-silver-thumbnail.png",
+      "position": {
+        "x": -3,
+        "y": 17,
+        "scale": 100
+      }
+    },
+    {
+      "id": "forest-jade",
+      "name": "Forest Jade",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/forest-jade.png",
+      "thumbnail": "assets/clothes/forest-jade-thumbnail.png",
+      "position": {
+        "x": -3,
+        "y": 17,
+        "scale": 100
+      }
+    },
+    {
+      "id": "copper-rose",
+      "name": "Copper Rose",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/copper-rose.png",
+      "thumbnail": "assets/clothes/copper-rose-thumbnail.png",
+      "position": {
+        "x": -3,
+        "y": 17,
+        "scale": 100
+      }
+    },
+    {
+      "id": "blush-pink-floral-ballgown",
+      "name": "Blush Pink Floral Ballgown",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/blush-pink-floral-ballgown.png",
+      "thumbnail": "assets/clothes/blush-pink-floral-ballgown-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 8,
+        "scale": 100
+      }
+    },
+    {
+      "id": "amethyst-orchid-ballgown",
+      "name": "Amethyst Orchid",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/amethyst-orchid-ballgown.png",
+      "thumbnail": "assets/clothes/amethyst-orchid-ballgown-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 8,
+        "scale": 100
+      }
+    },
+    {
+      "id": "midnight-sapphire-ballgown",
+      "name": "Midnight Sapphire",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/midnight-sapphire-ballgown.png",
+      "thumbnail": "assets/clothes/midnight-sapphire-ballgown-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 8,
+        "scale": 100
+      }
+    },
+    {
+      "id": "emerald-vines-ballgown",
+      "name": "Emerald Vines",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/emerald-vines-ballgown.png",
+      "thumbnail": "assets/clothes/emerald-vines-ballgown-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 8,
+        "scale": 100
+      }
+    },
+    {
+      "id": "ruby-hearts-ballgown",
+      "name": "Ruby Hearts",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/ruby-hearts-ballgown.png",
+      "thumbnail": "assets/clothes/ruby-hearts-ballgown-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 8,
+        "scale": 100
+      }
+    },
+    {
+      "id": "champagne-pearls-ballgown",
+      "name": "Champagne Pearls",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/champagne-pearls-ballgown.png",
+      "thumbnail": "assets/clothes/champagne-pearls-ballgown-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 8,
+        "scale": 100
+      }
+    },
+    {
+      "id": "icy-aquamarine-ballgown",
+      "name": "Icy Aquamarine",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/icy-aquamarine-ballgown.png",
+      "thumbnail": "assets/clothes/icy-aquamarine-ballgown-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 8,
+        "scale": 100
+      }
+    },
+    {
+      "id": "violet-starlight-ballgown",
+      "name": "Violet Starlight",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/violet-starlight-ballgown.png",
+      "thumbnail": "assets/clothes/violet-starlight-ballgown-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 8,
+        "scale": 100
+      }
+    },
+    {
+      "id": "buttercup-daisy-ballgown",
+      "name": "Buttercup Daisy",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/buttercup-daisy-ballgown.png",
+      "thumbnail": "assets/clothes/buttercup-daisy-ballgown-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 8,
+        "scale": 100
+      }
+    },
+    {
+      "id": "peacock-teal-ballgown",
+      "name": "Peacock Teal",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/peacock-teal-ballgown.png",
+      "thumbnail": "assets/clothes/peacock-teal-ballgown-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 8,
+        "scale": 100
+      }
+    },
+    {
+      "id": "rose-gold-ballgown",
+      "name": "Rose Gold",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/rose-gold-ballgown.png",
+      "thumbnail": "assets/clothes/rose-gold-ballgown-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 8,
+        "scale": 100
+      }
+    },
+    {
+      "id": "forest-fairy-ballgown",
+      "name": "Forest Fairy",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/forest-fairy-ballgown.png",
+      "thumbnail": "assets/clothes/forest-fairy-ballgown-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 8,
+        "scale": 100
+      }
+    },
+    {
+      "id": "coral-blossom-ballgown",
+      "name": "Coral Blossom",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/coral-blossom-ballgown.png",
+      "thumbnail": "assets/clothes/coral-blossom-ballgown-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 8,
+        "scale": 100
+      }
+    },
+    {
+      "id": "royal-plum-ballgown",
+      "name": "Royal Plum",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/royal-plum-ballgown.png",
+      "thumbnail": "assets/clothes/royal-plum-ballgown-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 8,
+        "scale": 100
+      }
+    },
+    {
+      "id": "silver-moon-ballgown",
+      "name": "Silver Moon",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/silver-moon-ballgown.png",
+      "thumbnail": "assets/clothes/silver-moon-ballgown-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 8,
+        "scale": 100
+      }
+    },
+    {
+      "id": "sunset-ombre-ballgown",
+      "name": "Sunset Ombre",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/sunset-ombre-ballgown.png",
+      "thumbnail": "assets/clothes/sunset-ombre-ballgown-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 8,
+        "scale": 100
+      }
+    },
+    {
+      "id": "pink-heart-embroidered-party-dress",
+      "name": "Pink Heart Party Dress",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/pink-heart-embroidered-party-dress.png",
+      "thumbnail": "assets/clothes/pink-heart-embroidered-party-dress-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": -23,
+        "scale": 93
+      }
+    },
+    {
+      "id": "electric-sapphire-stars",
+      "name": "Electric Sapphire Stars",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/electric-sapphire-stars.png",
+      "thumbnail": "assets/clothes/electric-sapphire-stars-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": -23,
+        "scale": 93
+      }
+    },
+    {
+      "id": "sunset-confetti",
+      "name": "Sunset Confetti",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/sunset-confetti.png",
+      "thumbnail": "assets/clothes/sunset-confetti-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": -23,
+        "scale": 93
+      }
+    },
+    {
+      "id": "emerald-fireflies",
+      "name": "Emerald Fireflies",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/emerald-fireflies.png",
+      "thumbnail": "assets/clothes/emerald-fireflies-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": -23,
+        "scale": 93
+      }
+    },
+    {
+      "id": "violet-celestial",
+      "name": "Violet Celestial",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/violet-celestial.png",
+      "thumbnail": "assets/clothes/violet-celestial-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": -23,
+        "scale": 93
+      }
+    },
+    {
+      "id": "ruby-sparkle",
+      "name": "Ruby Sparkle",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/ruby-sparkle.png",
+      "thumbnail": "assets/clothes/ruby-sparkle-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": -23,
+        "scale": 93
+      }
+    },
+    {
+      "id": "ocean-mermaid",
+      "name": "Ocean Mermaid",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/ocean-mermaid.png",
+      "thumbnail": "assets/clothes/ocean-mermaid-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": -23,
+        "scale": 93
+      }
+    },
+    {
+      "id": "golden-sunshine",
+      "name": "Golden Sunshine",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/golden-sunshine.png",
+      "thumbnail": "assets/clothes/golden-sunshine-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": -23,
+        "scale": 93
+      }
+    },
+    {
+      "id": "cotton-candy-swirls",
+      "name": "Cotton Candy Swirls",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/cotton-candy-swirls.png",
+      "thumbnail": "assets/clothes/cotton-candy-swirls-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": -23,
+        "scale": 93
+      }
+    },
+    {
+      "id": "midnight-constellation",
+      "name": "Midnight Constellation",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/midnight-constellation.png",
+      "thumbnail": "assets/clothes/midnight-constellation-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": -23,
+        "scale": 93
+      }
+    },
+    {
+      "id": "tangerine-daisies",
+      "name": "Tangerine Daisies",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/tangerine-daisies.png",
+      "thumbnail": "assets/clothes/tangerine-daisies-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": -23,
+        "scale": 93
+      }
+    },
+    {
+      "id": "mint-pearl",
+      "name": "Mint Pearl",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/mint-pearl.png",
+      "thumbnail": "assets/clothes/mint-pearl-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": -23,
+        "scale": 93
+      }
+    },
+    {
+      "id": "fuchsia-party",
+      "name": "Fuchsia Party",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/fuchsia-party.png",
+      "thumbnail": "assets/clothes/fuchsia-party-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": -23,
+        "scale": 93
+      }
+    },
+    {
+      "id": "royal-peacock",
+      "name": "Royal Peacock",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/royal-peacock.png",
+      "thumbnail": "assets/clothes/royal-peacock-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": -23,
+        "scale": 93
+      }
+    },
+    {
+      "id": "rainbow-festival",
+      "name": "Rainbow Festival",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/rainbow-festival.png",
+      "thumbnail": "assets/clothes/rainbow-festival-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": -23,
+        "scale": 93
+      }
+    },
+    {
+      "id": "silver-snowfall",
+      "name": "Silver Snowfall",
+      "category": "Dresses",
+      "slot": "dress",
+      "image": "assets/clothes/silver-snowfall.png",
+      "thumbnail": "assets/clothes/silver-snowfall-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": -23,
+        "scale": 93
+      }
+    },
+    {
+      "id": "cream-heart-tee",
+      "name": "Cream Heart Tee",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/cream-heart-tee.png",
+      "thumbnail": "assets/clothes/cream-heart-tee-thumbnail.png",
+      "position": {
+        "x": 2,
+        "y": 10,
+        "scale": 102
+      }
+    },
+    {
+      "id": "strawberry-picnic-tee",
+      "name": "Strawberry Picnic",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/strawberry-picnic-tee.png",
+      "thumbnail": "assets/clothes/strawberry-picnic-tee-thumbnail.png",
+      "position": {
+        "x": 2,
+        "y": 10,
+        "scale": 102
+      }
+    },
+    {
+      "id": "midnight-starlight-tee",
+      "name": "Midnight Starlight",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/midnight-starlight-tee.png",
+      "thumbnail": "assets/clothes/midnight-starlight-tee-thumbnail.png",
+      "position": {
+        "x": 2,
+        "y": 10,
+        "scale": 102
+      }
+    },
+    {
+      "id": "sunshine-daisies-tee",
+      "name": "Sunshine Daisies",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/sunshine-daisies-tee.png",
+      "thumbnail": "assets/clothes/sunshine-daisies-tee-thumbnail.png",
+      "position": {
+        "x": 2,
+        "y": 10,
+        "scale": 102
+      }
+    },
+    {
+      "id": "ocean-pearls-tee",
+      "name": "Ocean Pearls",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/ocean-pearls-tee.png",
+      "thumbnail": "assets/clothes/ocean-pearls-tee-thumbnail.png",
+      "position": {
+        "x": 2,
+        "y": 10,
+        "scale": 102
+      }
+    },
+    {
+      "id": "lilac-butterflies-tee",
+      "name": "Lilac Butterflies",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/lilac-butterflies-tee.png",
+      "thumbnail": "assets/clothes/lilac-butterflies-tee-thumbnail.png",
+      "position": {
+        "x": 2,
+        "y": 10,
+        "scale": 102
+      }
+    },
+    {
+      "id": "rainbow-confetti-tee",
+      "name": "Rainbow Confetti",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/rainbow-confetti-tee.png",
+      "thumbnail": "assets/clothes/rainbow-confetti-tee-thumbnail.png",
+      "position": {
+        "x": 2,
+        "y": 10,
+        "scale": 102
+      }
+    },
+    {
+      "id": "mint-cherry-tee",
+      "name": "Mint Cherry",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/mint-cherry-tee.png",
+      "thumbnail": "assets/clothes/mint-cherry-tee-thumbnail.png",
+      "position": {
+        "x": 2,
+        "y": 10,
+        "scale": 102
+      }
+    },
+    {
+      "id": "moonlight-magic-tee",
+      "name": "Moonlight Magic",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/moonlight-magic-tee.png",
+      "thumbnail": "assets/clothes/moonlight-magic-tee-thumbnail.png",
+      "position": {
+        "x": 2,
+        "y": 10,
+        "scale": 102
+      }
+    },
+    {
+      "id": "peach-polka-tee",
+      "name": "Peach Polka",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/peach-polka-tee.png",
+      "thumbnail": "assets/clothes/peach-polka-tee-thumbnail.png",
+      "position": {
+        "x": 2,
+        "y": 10,
+        "scale": 102
+      }
+    },
+    {
+      "id": "candy-cane-tee",
+      "name": "Candy Cane",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/candy-cane-tee.png",
+      "thumbnail": "assets/clothes/candy-cane-tee-thumbnail.png",
+      "position": {
+        "x": 2,
+        "y": 10,
+        "scale": 102
+      }
+    },
+    {
+      "id": "tropical-garden-tee",
+      "name": "Tropical Garden",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/tropical-garden-tee.png",
+      "thumbnail": "assets/clothes/tropical-garden-tee-thumbnail.png",
+      "position": {
+        "x": 2,
+        "y": 10,
+        "scale": 102
+      }
+    },
+    {
+      "id": "electric-sky-tee",
+      "name": "Electric Sky",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/electric-sky-tee.png",
+      "thumbnail": "assets/clothes/electric-sky-tee-thumbnail.png",
+      "position": {
+        "x": 2,
+        "y": 10,
+        "scale": 102
+      }
+    },
+    {
+      "id": "cotton-clouds-tee",
+      "name": "Cotton Clouds",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/cotton-clouds-tee.png",
+      "thumbnail": "assets/clothes/cotton-clouds-tee-thumbnail.png",
+      "position": {
+        "x": 2,
+        "y": 10,
+        "scale": 102
+      }
+    },
+    {
+      "id": "golden-sunshine-tee",
+      "name": "Golden Sunshine",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/golden-sunshine-tee.png",
+      "thumbnail": "assets/clothes/golden-sunshine-tee-thumbnail.png",
+      "position": {
+        "x": 2,
+        "y": 10,
+        "scale": 102
+      }
+    },
+    {
+      "id": "royal-jewels-tee",
+      "name": "Royal Jewels",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/royal-jewels-tee.png",
+      "thumbnail": "assets/clothes/royal-jewels-tee-thumbnail.png",
+      "position": {
+        "x": 2,
+        "y": 10,
+        "scale": 102
+      }
+    },
+    {
+      "id": "watermelon-splash-tee",
+      "name": "Watermelon Splash",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/watermelon-splash-tee.png",
+      "thumbnail": "assets/clothes/watermelon-splash-tee-thumbnail.png",
+      "position": {
+        "x": 2,
+        "y": 10,
+        "scale": 102
+      }
+    },
+    {
+      "id": "bubblegum-bows-tee",
+      "name": "Bubblegum Bows",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/bubblegum-bows-tee.png",
+      "thumbnail": "assets/clothes/bubblegum-bows-tee-thumbnail.png",
+      "position": {
+        "x": 2,
+        "y": 10,
+        "scale": 102
+      }
+    },
+    {
+      "id": "pastel-rainbows-tee",
+      "name": "Pastel Rainbows",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/pastel-rainbows-tee.png",
+      "thumbnail": "assets/clothes/pastel-rainbows-tee-thumbnail.png",
+      "position": {
+        "x": 2,
+        "y": 10,
+        "scale": 102
+      }
+    },
+    {
+      "id": "forest-leaves-tee",
+      "name": "Forest Leaves",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/forest-leaves-tee.png",
+      "thumbnail": "assets/clothes/forest-leaves-tee-thumbnail.png",
+      "position": {
+        "x": 2,
+        "y": 10,
+        "scale": 102
+      }
+    },
+    {
+      "id": "sparkle-party-tee",
+      "name": "Sparkle Party",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/sparkle-party-tee.png",
+      "thumbnail": "assets/clothes/sparkle-party-tee-thumbnail.png",
+      "position": {
+        "x": 2,
+        "y": 10,
+        "scale": 103
+      }
+    },
+    {
+      "id": "blueberry-checks-tee",
+      "name": "Blueberry Checks",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/blueberry-checks-tee.png",
+      "thumbnail": "assets/clothes/blueberry-checks-tee-thumbnail.png",
+      "position": {
+        "x": 2,
+        "y": 10,
+        "scale": 102
+      }
+    },
+    {
+      "id": "sunset-sprinkles-tee",
+      "name": "Sunset Sprinkles",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/sunset-sprinkles-tee.png",
+      "thumbnail": "assets/clothes/sunset-sprinkles-tee-thumbnail.png",
+      "position": {
+        "x": 2,
+        "y": 10,
+        "scale": 102
+      }
+    },
+    {
+      "id": "aqua-seashells-tee",
+      "name": "Aqua Seashells",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/aqua-seashells-tee.png",
+      "thumbnail": "assets/clothes/aqua-seashells-tee-thumbnail.png",
+      "position": {
+        "x": 2,
+        "y": 10,
+        "scale": 102
+      }
+    },
+    {
+      "id": "lemon-zest-tee",
+      "name": "Lemon Zest",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/lemon-zest-tee.png",
+      "thumbnail": "assets/clothes/lemon-zest-tee-thumbnail.png",
+      "position": {
+        "x": 2,
+        "y": 10,
+        "scale": 102
+      }
+    },
+    {
+      "id": "purple-flower-field-tee",
+      "name": "Purple Flower Field",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/purple-flower-field-tee.png",
+      "thumbnail": "assets/clothes/purple-flower-field-tee-thumbnail.png",
+      "position": {
+        "x": 2,
+        "y": 10,
+        "scale": 102
+      }
+    },
+    {
+      "id": "ivory-ribbed-heart-tank",
+      "name": "Ivory Ribbed Heart Tank",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/ivory-ribbed-heart-tank.png",
+      "thumbnail": "assets/clothes/ivory-ribbed-heart-tank-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "scale": 102
+      }
+    },
+    {
+      "id": "ruby-strawberries-ribbed-tank",
+      "name": "Ruby Strawberry Garden Tank",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/ruby-strawberries-ribbed-tank.png",
+      "thumbnail": "assets/clothes/ruby-strawberries-ribbed-tank-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "scale": 101
+      }
+    },
+    {
+      "id": "turquoise-shells-ribbed-tank",
+      "name": "Turquoise Ocean Shells Tank",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/turquoise-shells-ribbed-tank.png",
+      "thumbnail": "assets/clothes/turquoise-shells-ribbed-tank-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "scale": 101
+      }
+    },
+    {
+      "id": "violet-butterflies-ribbed-tank",
+      "name": "Violet Butterfly Kisses Tank",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/violet-butterflies-ribbed-tank.png",
+      "thumbnail": "assets/clothes/violet-butterflies-ribbed-tank-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "scale": 101
+      }
+    },
+    {
+      "id": "sunny-daisies-ribbed-tank",
+      "name": "Sunny Daisy Field Tank",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/sunny-daisies-ribbed-tank.png",
+      "thumbnail": "assets/clothes/sunny-daisies-ribbed-tank-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "scale": 101
+      }
+    },
+    {
+      "id": "mint-clovers-ribbed-tank",
+      "name": "Mint Lucky Clover Tank",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/mint-clovers-ribbed-tank.png",
+      "thumbnail": "assets/clothes/mint-clovers-ribbed-tank-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "scale": 101
+      }
+    },
+    {
+      "id": "royal-stars-ribbed-tank",
+      "name": "Royal Night Stars Tank",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/royal-stars-ribbed-tank.png",
+      "thumbnail": "assets/clothes/royal-stars-ribbed-tank-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "scale": 101
+      }
+    },
+    {
+      "id": "peach-rainbows-ribbed-tank",
+      "name": "Peach Rainbow Arches Tank",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/peach-rainbows-ribbed-tank.png",
+      "thumbnail": "assets/clothes/peach-rainbows-ribbed-tank-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "scale": 101
+      }
+    },
+    {
+      "id": "lilac-dots-ribbed-tank",
+      "name": "Lilac Polka Party Tank",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/lilac-dots-ribbed-tank.png",
+      "thumbnail": "assets/clothes/lilac-dots-ribbed-tank-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "scale": 101
+      }
+    },
+    {
+      "id": "ocean-jellyfish-ribbed-tank",
+      "name": "Ocean Jellyfish Tank",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/ocean-jellyfish-ribbed-tank.png",
+      "thumbnail": "assets/clothes/ocean-jellyfish-ribbed-tank-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "scale": 101
+      }
+    },
+    {
+      "id": "coral-cherries-ribbed-tank",
+      "name": "Coral Cherry Picnic Tank",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/coral-cherries-ribbed-tank.png",
+      "thumbnail": "assets/clothes/coral-cherries-ribbed-tank-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "scale": 101
+      }
+    },
+    {
+      "id": "lemon-suns-ribbed-tank",
+      "name": "Lemon Sunshine Tank",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/lemon-suns-ribbed-tank.png",
+      "thumbnail": "assets/clothes/lemon-suns-ribbed-tank-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "scale": 101
+      }
+    },
+    {
+      "id": "pink-bows-ribbed-tank",
+      "name": "Pink Ballet Bows Tank",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/pink-bows-ribbed-tank.png",
+      "thumbnail": "assets/clothes/pink-bows-ribbed-tank-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "scale": 101
+      }
+    },
+    {
+      "id": "sky-clouds-ribbed-tank",
+      "name": "Sky Cloud Parade Tank",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/sky-clouds-ribbed-tank.png",
+      "thumbnail": "assets/clothes/sky-clouds-ribbed-tank-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "scale": 101
+      }
+    },
+    {
+      "id": "emerald-leaves-ribbed-tank",
+      "name": "Emerald Tropical Leaves Tank",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/emerald-leaves-ribbed-tank.png",
+      "thumbnail": "assets/clothes/emerald-leaves-ribbed-tank-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "scale": 101
+      }
+    },
+    {
+      "id": "purple-comets-ribbed-tank",
+      "name": "Purple Shooting Stars Tank",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/purple-comets-ribbed-tank.png",
+      "thumbnail": "assets/clothes/purple-comets-ribbed-tank-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "scale": 101
+      }
+    },
+    {
+      "id": "watermelon-slices-ribbed-tank",
+      "name": "Watermelon Slice Tank",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/watermelon-slices-ribbed-tank.png",
+      "thumbnail": "assets/clothes/watermelon-slices-ribbed-tank-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "scale": 101
+      }
+    },
+    {
+      "id": "aqua-seahorses-ribbed-tank",
+      "name": "Aqua Seahorse Tank",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/aqua-seahorses-ribbed-tank.png",
+      "thumbnail": "assets/clothes/aqua-seahorses-ribbed-tank-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "scale": 101
+      }
+    },
+    {
+      "id": "magenta-swirls-ribbed-tank",
+      "name": "Magenta Candy Swirls Tank",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/magenta-swirls-ribbed-tank.png",
+      "thumbnail": "assets/clothes/magenta-swirls-ribbed-tank-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "scale": 101
+      }
+    },
+    {
+      "id": "blue-snowflakes-ribbed-tank",
+      "name": "Blue Snowflake Magic Tank",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/blue-snowflakes-ribbed-tank.png",
+      "thumbnail": "assets/clothes/blue-snowflakes-ribbed-tank-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "scale": 101
+      }
+    },
+    {
+      "id": "apricot-cupcakes-ribbed-tank",
+      "name": "Apricot Cupcake Party Tank",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/apricot-cupcakes-ribbed-tank.png",
+      "thumbnail": "assets/clothes/apricot-cupcakes-ribbed-tank-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "scale": 101
+      }
+    },
+    {
+      "id": "lavender-moons-ribbed-tank",
+      "name": "Lavender Moonlight Tank",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/lavender-moons-ribbed-tank.png",
+      "thumbnail": "assets/clothes/lavender-moons-ribbed-tank-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "scale": 101
+      }
+    },
+    {
+      "id": "teal-diamonds-ribbed-tank",
+      "name": "Teal Diamond Sparkle Tank",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/teal-diamonds-ribbed-tank.png",
+      "thumbnail": "assets/clothes/teal-diamonds-ribbed-tank-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "scale": 101
+      }
+    },
+    {
+      "id": "rose-flowers-ribbed-tank",
+      "name": "Rose Garden Flowers Tank",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/rose-flowers-ribbed-tank.png",
+      "thumbnail": "assets/clothes/rose-flowers-ribbed-tank-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "scale": 101
+      }
+    },
+    {
+      "id": "periwinkle-music-ribbed-tank",
+      "name": "Periwinkle Music Notes Tank",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/periwinkle-music-ribbed-tank.png",
+      "thumbnail": "assets/clothes/periwinkle-music-ribbed-tank-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "scale": 101
+      }
+    },
+    {
+      "id": "golden-confetti-ribbed-tank",
+      "name": "Golden Confetti Party Tank",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/golden-confetti-ribbed-tank.png",
+      "thumbnail": "assets/clothes/golden-confetti-ribbed-tank-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "scale": 101
+      }
+    },
+    {
+      "id": "pastel-floral-smocked-puff-sleeve-blouse",
+      "name": "Pastel Floral Smocked Puff-Sleeve Blouse",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/pastel-floral-smocked-puff-sleeve-blouse.png",
+      "thumbnail": "assets/clothes/pastel-floral-smocked-puff-sleeve-blouse-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 19,
+        "scale": 100
+      }
+    },
+    {
+      "id": "ivory-floral-smocked-blouse-with-blue-bow",
+      "name": "Ivory Floral Smocked Blouse with Blue Bow",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/ivory-floral-smocked-blouse-with-blue-bow.png",
+      "thumbnail": "assets/clothes/ivory-floral-smocked-blouse-with-blue-bow-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": -63,
+        "scale": 51
+      }
+    },
+    {
+      "id": "ivory-gingham-teddy-bear-blouse",
+      "name": "Ivory Gingham Teddy Bear Blouse",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/ivory-gingham-teddy-bear-blouse.png",
+      "thumbnail": "assets/clothes/ivory-gingham-teddy-bear-blouse-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": -59,
+        "scale": 51
+      }
+    },
+    {
+      "id": "lavender-gingham-daisy-peplum-blouse",
+      "name": "Lavender Gingham Daisy Peplum Blouse",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/lavender-gingham-daisy-peplum-blouse.png",
+      "thumbnail": "assets/clothes/lavender-gingham-daisy-peplum-blouse-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": -59,
+        "scale": 51
+      }
+    },
+    {
+      "id": "pastel-yellow-gingham-heart-trimmed-blouse",
+      "name": "Pastel Yellow Gingham Heart-Trimmed Blouse",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/pastel-yellow-gingham-heart-trimmed-blouse.png",
+      "thumbnail": "assets/clothes/pastel-yellow-gingham-heart-trimmed-blouse-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": -59,
+        "scale": 51
+      }
+    },
+    {
+      "id": "sage-green-smocked-puff-sleeve-blouse",
+      "name": "Sage Green Smocked Puff-Sleeve Blouse",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/sage-green-smocked-puff-sleeve-blouse.png",
+      "thumbnail": "assets/clothes/sage-green-smocked-puff-sleeve-blouse-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": -59,
+        "scale": 51
+      }
+    },
+    {
+      "id": "pastel-floral-ivory-crewneck-sweater",
+      "name": "Pastel Floral Ivory Crewneck Sweater",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/pastel-floral-ivory-crewneck-sweater.png",
+      "thumbnail": "assets/clothes/pastel-floral-ivory-crewneck-sweater-thumbnail.png",
+      "position": {
+        "x": -6,
+        "y": -26,
+        "scale": 73
+      }
+    },
+    {
+      "id": "black-oversized-sweatshirt-with-masked-teddy-bear",
+      "name": "Black Oversized Sweatshirt with Masked Teddy Bear",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/black-oversized-sweatshirt-with-masked-teddy-bear.png",
+      "thumbnail": "assets/clothes/black-oversized-sweatshirt-with-masked-teddy-bear-thumbnail.png",
+      "position": {
+        "x": -6,
+        "y": -15,
+        "scale": 73
+      }
+    },
+    {
+      "id": "kawaii-graffiti-sunshine-yellow-sweatshirt",
+      "name": "Kawaii Graffiti Sunshine Yellow Sweatshirt",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/kawaii-graffiti-sunshine-yellow-sweatshirt.png",
+      "thumbnail": "assets/clothes/kawaii-graffiti-sunshine-yellow-sweatshirt-thumbnail.png",
+      "position": {
+        "x": -6,
+        "y": -15,
+        "scale": 73
+      }
+    },
+    {
+      "id": "kawaii-red-heart-sweater",
+      "name": "Kawaii Red Heart Sweater",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/kawaii-red-heart-sweater.png",
+      "thumbnail": "assets/clothes/kawaii-red-heart-sweater-thumbnail.png",
+      "position": {
+        "x": -6,
+        "y": -16,
+        "scale": 73
+      }
+    },
+    {
+      "id": "kawaii-strawberry-bow-sweatshirt",
+      "name": "Kawaii Strawberry Bow Sweatshirt",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/kawaii-strawberry-bow-sweatshirt.png",
+      "thumbnail": "assets/clothes/kawaii-strawberry-bow-sweatshirt-thumbnail.png",
+      "position": {
+        "x": -6,
+        "y": -26,
+        "scale": 73
+      }
+    },
+    {
+      "id": "lavender-star-patterned-crewneck-sweatshirt",
+      "name": "Lavender Star-Patterned Crewneck Sweatshirt",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/lavender-star-patterned-crewneck-sweatshirt.png",
+      "thumbnail": "assets/clothes/lavender-star-patterned-crewneck-sweatshirt-thumbnail.png",
+      "position": {
+        "x": -6,
+        "y": -26,
+        "scale": 73
+      }
+    },
+    {
+      "id": "mint-to-emerald-gradient-sweatshirt",
+      "name": "Mint-to-Emerald Gradient Sweatshirt",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/mint-to-emerald-gradient-sweatshirt.png",
+      "thumbnail": "assets/clothes/mint-to-emerald-gradient-sweatshirt-thumbnail.png",
+      "position": {
+        "x": -6,
+        "y": -21,
+        "scale": 73
+      }
+    },
+    {
+      "id": "oversized-sage-green-tie-dye-sweatshirt",
+      "name": "Oversized Sage Green Tie-Dye Sweatshirt",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/oversized-sage-green-tie-dye-sweatshirt.png",
+      "thumbnail": "assets/clothes/oversized-sage-green-tie-dye-sweatshirt-thumbnail.png",
+      "position": {
+        "x": -6,
+        "y": -29,
+        "scale": 71
+      }
+    },
+    {
+      "id": "pastel-pink-heart-puff-sleeve-sweatshirt",
+      "name": "Pastel Pink Heart Puff-Sleeve Sweatshirt",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/pastel-pink-heart-puff-sleeve-sweatshirt.png",
+      "thumbnail": "assets/clothes/pastel-pink-heart-puff-sleeve-sweatshirt-thumbnail.png",
+      "position": {
+        "x": -6,
+        "y": -26,
+        "scale": 73
+      }
+    },
+    {
+      "id": "rainbow-tie-dye-oversized-sweatshirt",
+      "name": "Rainbow Tie-Dye Oversized Sweatshirt",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/rainbow-tie-dye-oversized-sweatshirt.png",
+      "thumbnail": "assets/clothes/rainbow-tie-dye-oversized-sweatshirt-thumbnail.png",
+      "position": {
+        "x": -6,
+        "y": -30,
+        "scale": 70
+      }
+    },
+    {
+      "id": "vibrant-rainbow-puffy-sweatshirt",
+      "name": "Vibrant Rainbow Puffy Sweatshirt",
+      "category": "Tops",
+      "slot": "top",
+      "image": "assets/clothes/vibrant-rainbow-puffy-sweatshirt.png",
+      "thumbnail": "assets/clothes/vibrant-rainbow-puffy-sweatshirt-thumbnail.png",
+      "position": {
+        "x": -6,
+        "y": -26,
+        "scale": 71
+      }
+    },
+    {
+      "id": "embellished-black-wide-leg-jeans",
+      "name": "Embellished Black Wide-Leg Jeans",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/embellished-black-wide-leg-jeans.png",
+      "thumbnail": "assets/clothes/embellished-black-wide-leg-jeans-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 255,
+        "scale": 53
+      }
+    },
+    {
+      "id": "embellished-kawaii-pearl-studded-jeans",
+      "name": "Embellished Kawaii Pearl-Studded Jeans",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/embellished-kawaii-pearl-studded-jeans.png",
+      "thumbnail": "assets/clothes/embellished-kawaii-pearl-studded-jeans-thumbnail.png",
+      "position": {
+        "x": -2,
+        "y": 174,
+        "scale": 65
+      }
+    },
+    {
+      "id": "embroidered-butterfly-wide-leg-jeans",
+      "name": "Embroidered Butterfly Wide-Leg Jeans",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/embroidered-butterfly-wide-leg-jeans.png",
+      "thumbnail": "assets/clothes/embroidered-butterfly-wide-leg-jeans-thumbnail.png",
+      "position": {
+        "x": -2,
+        "y": 174,
+        "scale": 65
+      }
+    },
+    {
+      "id": "graffiti-heartwide-leg-jeans",
+      "name": "Graffiti Heartwide-Leg Jeans",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/graffiti-heartwide-leg-jeans.png",
+      "thumbnail": "assets/clothes/graffiti-heartwide-leg-jeans-thumbnail.png",
+      "position": {
+        "x": -2,
+        "y": 174,
+        "scale": 65
+      }
+    },
+    {
+      "id": "graffiti-yellow-wide-leg-jeans",
+      "name": "Graffiti Yellow Wide-Leg Jeans",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/graffiti-yellow-wide-leg-jeans.png",
+      "thumbnail": "assets/clothes/graffiti-yellow-wide-leg-jeans-thumbnail.png",
+      "position": {
+        "x": -2,
+        "y": 174,
+        "scale": 65
+      }
+    },
+    {
+      "id": "pastel-pearl-bow-wide-leg-jeans",
+      "name": "Pastel Pearl Bow Wide-Leg Jeans",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/pastel-pearl-bow-wide-leg-jeans.png",
+      "thumbnail": "assets/clothes/pastel-pearl-bow-wide-leg-jeans-thumbnail.png",
+      "position": {
+        "x": -2,
+        "y": 174,
+        "scale": 65
+      }
+    },
+    {
+      "id": "pink-graffiti-distressed-wide-leg-jeans",
+      "name": "Pink Graffiti Distressed Wide-Leg Jeans",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/pink-graffiti-distressed-wide-leg-jeans.png",
+      "thumbnail": "assets/clothes/pink-graffiti-distressed-wide-leg-jeans-thumbnail.png",
+      "position": {
+        "x": -2,
+        "y": 174,
+        "scale": 65
+      }
+    },
+    {
+      "id": "playful-acid-wash-graffiti-jeans",
+      "name": "Playful Acid-Wash Graffiti Jeans",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/playful-acid-wash-graffiti-jeans.png",
+      "thumbnail": "assets/clothes/playful-acid-wash-graffiti-jeans-thumbnail.png",
+      "position": {
+        "x": -2,
+        "y": 174,
+        "scale": 65
+      }
+    },
+    {
+      "id": "distressed-brown-wide-leg-jeans",
+      "name": "Distressed Brown Wide-Leg Jeans",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/distressed-brown-wide-leg-jeans.png",
+      "thumbnail": "assets/clothes/distressed-brown-wide-leg-jeans-thumbnail.png",
+      "position": {
+        "x": -4,
+        "y": 181,
+        "scale": 64
+      }
+    },
+    {
+      "id": "distressed-cranberry-wide-leg-jeans",
+      "name": "Distressed Cranberry Wide-Leg Jeans",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/distressed-cranberry-wide-leg-jeans.png",
+      "thumbnail": "assets/clothes/distressed-cranberry-wide-leg-jeans-thumbnail.png",
+      "position": {
+        "x": -4,
+        "y": 181,
+        "scale": 64
+      }
+    },
+    {
+      "id": "distressed-tan-wide-leg-jeans",
+      "name": "Distressed Tan Wide-Leg Jeans",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/distressed-tan-wide-leg-jeans.png",
+      "thumbnail": "assets/clothes/distressed-tan-wide-leg-jeans-thumbnail.png",
+      "position": {
+        "x": -4,
+        "y": 181,
+        "scale": 63
+      }
+    },
+    {
+      "id": "emerald-distressed-wide-leg-jeans",
+      "name": "Emerald Distressed Wide-Leg Jeans",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/emerald-distressed-wide-leg-jeans.png",
+      "thumbnail": "assets/clothes/emerald-distressed-wide-leg-jeans-thumbnail.png",
+      "position": {
+        "x": -4,
+        "y": 181,
+        "scale": 64
+      }
+    },
+    {
+      "id": "orange-ripped-denim-bermuda-shorts",
+      "name": "Orange Ripped Denim Bermuda Shorts",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/orange-ripped-denim-bermuda-shorts.png",
+      "thumbnail": "assets/clothes/orange-ripped-denim-bermuda-shorts-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 255,
+        "scale": 53
+      }
+    },
+    {
+      "id": "purple-distressed-wide-leg-denim-culottes",
+      "name": "Purple Distressed Wide-Leg Denim Culottes",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/purple-distressed-wide-leg-denim-culottes.png",
+      "thumbnail": "assets/clothes/purple-distressed-wide-leg-denim-culottes-thumbnail.png",
+      "position": {
+        "x": -4,
+        "y": 181,
+        "scale": 64
+      }
+    },
+    {
+      "id": "white-ripped-denim-culottes",
+      "name": "White Ripped Denim Culottes",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/white-ripped-denim-culottes.png",
+      "thumbnail": "assets/clothes/white-ripped-denim-culottes-thumbnail.png",
+      "position": {
+        "x": -4,
+        "y": 181,
+        "scale": 64
+      }
+    },
+    {
+      "id": "pink-drawstring-sweatpants",
+      "name": "Pink Drawstring Sweatpants",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/pink-drawstring-sweatpants.png",
+      "thumbnail": "assets/clothes/pink-drawstring-sweatpants-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 172,
+        "scale": 86
+      }
+    },
+    {
+      "id": "white-cropped-jogger-sweatpants",
+      "name": "White Cropped Jogger Sweatpants",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/white-cropped-jogger-sweatpants.png",
+      "thumbnail": "assets/clothes/white-cropped-jogger-sweatpants-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 244,
+        "scale": 60
+      }
+    },
+    {
+      "id": "black-suede-tassel-cargo-joggers",
+      "name": "Black Suede Tassel Cargo Joggers",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/black-suede-tassel-cargo-joggers.png",
+      "thumbnail": "assets/clothes/black-suede-tassel-cargo-joggers-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 313,
+        "scale": 45
+      }
+    },
+    {
+      "id": "glossy-sapphire-blue-rope-trim-cargo-joggers",
+      "name": "Glossy Sapphire Blue Rope-Trim Cargo Joggers",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/glossy-sapphire-blue-rope-trim-cargo-joggers.png",
+      "thumbnail": "assets/clothes/glossy-sapphire-blue-rope-trim-cargo-joggers-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 304,
+        "scale": 47
+      }
+    },
+    {
+      "id": "glossy-gold-tassel-cargo-joggers",
+      "name": "Glossy Gold Tassel Cargo Joggers",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/glossy-gold-tassel-cargo-joggers.png",
+      "thumbnail": "assets/clothes/glossy-gold-tassel-cargo-joggers-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 299,
+        "scale": 49
+      }
+    },
+    {
+      "id": "chrome-silver-star-heart-cargo-joggers",
+      "name": "Chrome Silver Star-Heart Cargo Joggers",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/chrome-silver-star-heart-cargo-joggers.png",
+      "thumbnail": "assets/clothes/chrome-silver-star-heart-cargo-joggers-thumbnail.png",
+      "position": {
+        "x": -2,
+        "y": 295,
+        "scale": 52
+      }
+    },
+    {
+      "id": "olive-green-cargo-joggers-with-rope-accents",
+      "name": "Olive Green Cargo Joggers with Rope Accents",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/olive-green-cargo-joggers-with-rope-accents.png",
+      "thumbnail": "assets/clothes/olive-green-cargo-joggers-with-rope-accents-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 275,
+        "scale": 51
+      }
+    },
+    {
+      "id": "maroon-patchwork-star-and-heart-joggers",
+      "name": "Maroon Patchwork Star and Heart Joggers",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/maroon-patchwork-star-and-heart-joggers.png",
+      "thumbnail": "assets/clothes/maroon-patchwork-star-and-heart-joggers-thumbnail.png",
+      "position": {
+        "x": -2,
+        "y": 306,
+        "scale": 59
+      }
+    },
+    {
+      "id": "pastel-lavender-embroidered-joggers",
+      "name": "Pastel Lavender Embroidered Joggers",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/pastel-lavender-embroidered-joggers.png",
+      "thumbnail": "assets/clothes/pastel-lavender-embroidered-joggers-thumbnail.png",
+      "position": {
+        "x": -2,
+        "y": 270,
+        "scale": 61
+      }
+    },
+    {
+      "id": "spider-gwen-webbed-cargo-joggers",
+      "name": "Spider-Gwen Webbed Cargo Joggers",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/spider-gwen-webbed-cargo-joggers.png",
+      "thumbnail": "assets/clothes/spider-gwen-webbed-cargo-joggers-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 302,
+        "scale": 44
+      }
+    },
+    {
+      "id": "vivid-tiger-stripe-tassel-cargo-joggers",
+      "name": "Vivid Tiger-Stripe Tassel Cargo Joggers",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/vivid-tiger-stripe-tassel-cargo-joggers.png",
+      "thumbnail": "assets/clothes/vivid-tiger-stripe-tassel-cargo-joggers-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 302,
+        "scale": 44
+      }
+    },
+    {
+      "id": "glossy-pastel-marble-cargo-joggers",
+      "name": "Glossy Pastel Marble Cargo Joggers",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/glossy-pastel-marble-cargo-joggers.png",
+      "thumbnail": "assets/clothes/glossy-pastel-marble-cargo-joggers-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 302,
+        "scale": 44
+      }
+    },
+    {
+      "id": "terracotta-paisley-embroidered-cargo-joggers",
+      "name": "Terracotta Paisley Embroidered Cargo Joggers",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/terracotta-paisley-embroidered-cargo-joggers.png",
+      "thumbnail": "assets/clothes/terracotta-paisley-embroidered-cargo-joggers-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 302,
+        "scale": 44
+      }
+    },
+    {
+      "id": "lavender-striped-tassel-cargo-joggers",
+      "name": "Lavender Striped Tassel Cargo Joggers",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/lavender-striped-tassel-cargo-joggers.png",
+      "thumbnail": "assets/clothes/lavender-striped-tassel-cargo-joggers-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 302,
+        "scale": 44
+      }
+    },
+    {
+      "id": "ornate-crimson-and-gold-damask-skirt",
+      "name": "Ornate Crimson and Gold Damask Skirt",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/ornate-crimson-and-gold-damask-skirt.png",
+      "thumbnail": "assets/clothes/ornate-crimson-and-gold-damask-skirt-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 165,
+        "scale": 55
+      }
+    },
+    {
+      "id": "watercolor-ombre-pleated-tiered-skirt",
+      "name": "Watercolor Ombre Pleated Tiered Skirt",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/watercolor-ombre-pleated-tiered-skirt.png",
+      "thumbnail": "assets/clothes/watercolor-ombre-pleated-tiered-skirt-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 165,
+        "scale": 55
+      }
+    },
+    {
+      "id": "teal-and-coral-gingham-pleated-skirt",
+      "name": "Teal and Coral Gingham Pleated Skirt",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/teal-and-coral-gingham-pleated-skirt.png",
+      "thumbnail": "assets/clothes/teal-and-coral-gingham-pleated-skirt-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 165,
+        "scale": 55
+      }
+    },
+    {
+      "id": "chartreuse-chevron-pleated-skirt",
+      "name": "Chartreuse Chevron Pleated Skirt",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/chartreuse-chevron-pleated-skirt.png",
+      "thumbnail": "assets/clothes/chartreuse-chevron-pleated-skirt-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 165,
+        "scale": 55
+      }
+    },
+    {
+      "id": "celadon-and-terracotta-botanical-pleated-skirt",
+      "name": "Celadon and Terracotta Botanical Pleated Skirt",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/celadon-and-terracotta-botanical-pleated-skirt.png",
+      "thumbnail": "assets/clothes/celadon-and-terracotta-botanical-pleated-skirt-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 165,
+        "scale": 55
+      }
+    },
+    {
+      "id": "art-deco-navy-and-gold-pleated-skirt",
+      "name": "Art Deco Navy and Gold Pleated Skirt",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/art-deco-navy-and-gold-pleated-skirt.png",
+      "thumbnail": "assets/clothes/art-deco-navy-and-gold-pleated-skirt-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 165,
+        "scale": 55
+      }
+    },
+    {
+      "id": "pastel-pink-bow-and-rose-pleated-skirt",
+      "name": "Pastel Pink Bow and Rose Pleated Skirt",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/pastel-pink-bow-and-rose-pleated-skirt.png",
+      "thumbnail": "assets/clothes/pastel-pink-bow-and-rose-pleated-skirt-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 165,
+        "scale": 55
+      }
+    },
+    {
+      "id": "navy-starry-pleated-skirt",
+      "name": "Navy Starry Pleated Skirt",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/navy-starry-pleated-skirt.png",
+      "thumbnail": "assets/clothes/navy-starry-pleated-skirt-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 165,
+        "scale": 55
+      }
+    },
+    {
+      "id": "lemon-yellow-pinstriped-pleated-skirt",
+      "name": "Lemon Yellow Pinstriped Pleated Skirt",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/lemon-yellow-pinstriped-pleated-skirt.png",
+      "thumbnail": "assets/clothes/lemon-yellow-pinstriped-pleated-skirt-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 165,
+        "scale": 55
+      }
+    },
+    {
+      "id": "glittery-pink-pleated-skirt",
+      "name": "Glittery Pink Pleated Skirt",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/glittery-pink-pleated-skirt.png",
+      "thumbnail": "assets/clothes/glittery-pink-pleated-skirt-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 165,
+        "scale": 55
+      }
+    },
+    {
+      "id": "wood-grain-pleated-a-line-skirt",
+      "name": "Wood-Grain Pleated A-Line Skirt",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/wood-grain-pleated-a-line-skirt.png",
+      "thumbnail": "assets/clothes/wood-grain-pleated-a-line-skirt-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 165,
+        "scale": 55
+      }
+    },
+    {
+      "id": "red-tartan-pleated-skirt-cutout",
+      "name": "Red Tartan Pleated Skirt",
+      "category": "Bottoms",
+      "slot": "bottom",
+      "image": "assets/clothes/red-tartan-pleated-skirt-cutout.png",
+      "thumbnail": "assets/clothes/red-tartan-pleated-skirt-cutout-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 165,
+        "scale": 55
+      }
+    },
+    {
+      "id": "pink-glitter-bow-sneakers",
+      "name": "Pink Glitter Bow Sneakers",
+      "category": "Shoes",
+      "slot": "shoes",
+      "image": "assets/clothes/pink-glitter-bow-sneakers.png",
+      "thumbnail": "assets/clothes/pink-glitter-bow-sneakers-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 94,
+        "scale": 88
+      }
+    },
+    {
+      "id": "blue-butterfly-glitter-sneakers",
+      "name": "Blue Butterfly Glitter Sneakers",
+      "category": "Shoes",
+      "slot": "shoes",
+      "image": "assets/clothes/blue-butterfly-glitter-sneakers.png",
+      "thumbnail": "assets/clothes/blue-butterfly-glitter-sneakers-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 94,
+        "scale": 88
+      }
+    },
+    {
+      "id": "red-heart-sneakers",
+      "name": "Red Heart Sneakers",
+      "category": "Shoes",
+      "slot": "shoes",
+      "image": "assets/clothes/red-heart-sneakers.png",
+      "thumbnail": "assets/clothes/red-heart-sneakers-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 94,
+        "scale": 88
+      }
+    },
+    {
+      "id": "white-floral-sneakers",
+      "name": "White Floral Sneakers",
+      "category": "Shoes",
+      "slot": "shoes",
+      "image": "assets/clothes/white-floral-sneakers.png",
+      "thumbnail": "assets/clothes/white-floral-sneakers-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 94,
+        "scale": 88
+      }
+    },
+    {
+      "id": "yellow-daisy-glitter-sneakers",
+      "name": "Yellow Daisy Glitter Sneakers",
+      "category": "Shoes",
+      "slot": "shoes",
+      "image": "assets/clothes/yellow-daisy-glitter-sneakers.png",
+      "thumbnail": "assets/clothes/yellow-daisy-glitter-sneakers-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 94,
+        "scale": 88
+      }
+    },
+    {
+      "id": "enchanted-clover-garden-sneakers",
+      "name": "Enchanted Clover Garden Sneakers",
+      "category": "Shoes",
+      "slot": "shoes",
+      "image": "assets/clothes/enchanted-clover-garden-sneakers.png",
+      "thumbnail": "assets/clothes/enchanted-clover-garden-sneakers-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 94,
+        "scale": 88
+      }
+    },
+    {
+      "id": "autumn-maple-leaf-sneakers",
+      "name": "Autumn Maple Leaf Sneakers",
+      "category": "Shoes",
+      "slot": "shoes",
+      "image": "assets/clothes/autumn-maple-leaf-sneakers.png",
+      "thumbnail": "assets/clothes/autumn-maple-leaf-sneakers-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 94,
+        "scale": 88
+      }
+    },
+    {
+      "id": "lush-meadow-sneakers",
+      "name": "Lush Meadow Sneakers",
+      "category": "Shoes",
+      "slot": "shoes",
+      "image": "assets/clothes/lush-meadow-sneakers.png",
+      "thumbnail": "assets/clothes/lush-meadow-sneakers-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 94,
+        "scale": 88
+      }
+    },
+    {
+      "id": "neon-lightning-sneakers",
+      "name": "Neon Lightning Sneakers",
+      "category": "Shoes",
+      "slot": "shoes",
+      "image": "assets/clothes/neon-lightning-sneakers.png",
+      "thumbnail": "assets/clothes/neon-lightning-sneakers-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 94,
+        "scale": 88
+      }
+    },
+    {
+      "id": "tropical-hibiscus-sneakers",
+      "name": "Tropical Hibiscus Sneakers",
+      "category": "Shoes",
+      "slot": "shoes",
+      "image": "assets/clothes/tropical-hibiscus-sneakers.png",
+      "thumbnail": "assets/clothes/tropical-hibiscus-sneakers-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 94,
+        "scale": 88
+      }
+    },
+    {
+      "id": "galaxy-swirl-sneakers",
+      "name": "Galaxy Swirl Sneakers",
+      "category": "Shoes",
+      "slot": "shoes",
+      "image": "assets/clothes/galaxy-swirl-sneakers.png",
+      "thumbnail": "assets/clothes/galaxy-swirl-sneakers-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 94,
+        "scale": 88
+      }
+    },
+    {
+      "id": "honeycomb-bee-sneakers",
+      "name": "Honeycomb Bee Sneakers",
+      "category": "Shoes",
+      "slot": "shoes",
+      "image": "assets/clothes/honeycomb-bee-sneakers.png",
+      "thumbnail": "assets/clothes/honeycomb-bee-sneakers-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 94,
+        "scale": 88
+      }
+    },
+    {
+      "id": "pastel-galaxy-sneakers",
+      "name": "Pastel Galaxy Sneakers",
+      "category": "Shoes",
+      "slot": "shoes",
+      "image": "assets/clothes/pastel-galaxy-sneakers.png",
+      "thumbnail": "assets/clothes/pastel-galaxy-sneakers-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 94,
+        "scale": 88
+      }
+    },
+    {
+      "id": "emerald-floral-acorn-sneakers",
+      "name": "Emerald Floral Acorn Sneakers",
+      "category": "Shoes",
+      "slot": "shoes",
+      "image": "assets/clothes/emerald-floral-acorn-sneakers.png",
+      "thumbnail": "assets/clothes/emerald-floral-acorn-sneakers-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 94,
+        "scale": 88
+      }
+    },
+    {
+      "id": "pink-gold-hibiscus-sneakers",
+      "name": "Pink Gold Hibiscus Sneakers",
+      "category": "Shoes",
+      "slot": "shoes",
+      "image": "assets/clothes/pink-gold-hibiscus-sneakers.png",
+      "thumbnail": "assets/clothes/pink-gold-hibiscus-sneakers-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 94,
+        "scale": 88
+      }
+    },
+    {
+      "id": "pink-heart-glitter-sneakers",
+      "name": "Pink Heart Glitter Sneakers",
+      "category": "Shoes",
+      "slot": "shoes",
+      "image": "assets/clothes/pink-heart-glitter-sneakers.png",
+      "thumbnail": "assets/clothes/pink-heart-glitter-sneakers-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 94,
+        "scale": 88
+      }
+    },
+    {
+      "id": "gothic-glitter-heart-sneakers",
+      "name": "Gothic Glitter Heart Sneakers",
+      "category": "Shoes",
+      "slot": "shoes",
+      "image": "assets/clothes/gothic-glitter-heart-sneakers.png",
+      "thumbnail": "assets/clothes/gothic-glitter-heart-sneakers-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 94,
+        "scale": 88
+      }
+    },
+    {
+      "id": "turquoise-mermaid-sneakers",
+      "name": "Turquoise Mermaid Sneakers",
+      "category": "Shoes",
+      "slot": "shoes",
+      "image": "assets/clothes/turquoise-mermaid-sneakers.png",
+      "thumbnail": "assets/clothes/turquoise-mermaid-sneakers-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 94,
+        "scale": 88
+      }
+    },
+    {
+      "id": "lavender-heart-sneakers",
+      "name": "Lavender Heart Sneakers",
+      "category": "Shoes",
+      "slot": "shoes",
+      "image": "assets/clothes/lavender-heart-sneakers.png",
+      "thumbnail": "assets/clothes/lavender-heart-sneakers-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 94,
+        "scale": 88
+      }
+    },
+    {
+      "id": "midnight-celestial-sneakers",
+      "name": "Midnight Celestial Sneakers",
+      "category": "Shoes",
+      "slot": "shoes",
+      "image": "assets/clothes/midnight-celestial-sneakers.png",
+      "thumbnail": "assets/clothes/midnight-celestial-sneakers-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 94,
+        "scale": 88
+      }
+    },
+    {
+      "id": "pink-cherry-blossom-sneakers",
+      "name": "Pink Cherry Blossom Sneakers",
+      "category": "Shoes",
+      "slot": "shoes",
+      "image": "assets/clothes/pink-cherry-blossom-sneakers.png",
+      "thumbnail": "assets/clothes/pink-cherry-blossom-sneakers-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": 94,
+        "scale": 88
+      }
+    },
+    {
+      "id": "hair-new-long-brown-side-swept",
+      "name": "Long Brown Side-Swept Hair",
+      "category": "Hair",
+      "slot": "hair",
+      "image": "assets/clothes/hair/long-brown-side-swept.png",
+      "position": {
+        "x": 0,
+        "y": -96,
+        "scale": 87
+      }
+    },
+    {
+      "id": "hair-messy-high-bun",
+      "name": "Messy High Bun with Tendrils",
+      "category": "Hair",
+      "slot": "hair",
+      "image": "assets/clothes/hair/messy-high-bun.png",
+      "position": {
+        "x": -2,
+        "y": -286,
+        "scale": 70
+      }
+    },
+    {
+      "id": "hair-voluminous-curly-bob",
+      "name": "Voluminous Curly Bob",
+      "category": "Hair",
+      "slot": "hair",
+      "image": "assets/clothes/hair/voluminous-curly-bob.png",
+      "position": {
+        "x": -2,
+        "y": -51,
+        "scale": 112
+      }
+    },
+    {
+      "id": "hair-straight-bob-bangs",
+      "name": "Straight Bob with Bangs",
+      "category": "Hair",
+      "slot": "hair",
+      "image": "assets/clothes/hair/straight-bob-bangs.png",
+      "position": {
+        "x": -9,
+        "y": -105,
+        "scale": 92
+      }
+    },
+    {
+      "id": "hair-double-space-buns",
+      "name": "Double Space Buns",
+      "category": "Hair",
+      "slot": "hair",
+      "image": "assets/clothes/hair/double-space-buns.png",
+      "position": {
+        "x": -11,
+        "y": -201,
+        "scale": 76
+      }
+    },
+    {
+      "id": "hair-long-hollywood-waves",
+      "name": "Long Hollywood Waves",
+      "category": "Hair",
+      "slot": "hair",
+      "image": "assets/clothes/hair/long-hollywood-waves.png",
+      "thumbnail": "assets/clothes/hair/long-hollywood-waves-thumbnail.png",
+      "position": {
+        "x": -13,
+        "y": -384,
+        "scale": 57
+      }
+    },
+    {
+      "id": "hair-side-french-braid",
+      "name": "Side French Braid",
+      "category": "Hair",
+      "slot": "hair",
+      "image": "assets/clothes/hair/side-french-braid.png",
+      "thumbnail": "assets/clothes/hair/side-french-braid-thumbnail.png",
+      "position": {
+        "x": 9,
+        "y": -418,
+        "scale": 44
+      }
+    },
+    {
+      "id": "hair-double-dutch-braids",
+      "name": "Double Dutch Braids",
+      "category": "Hair",
+      "slot": "hair",
+      "image": "assets/clothes/hair/double-dutch-braids.png",
+      "thumbnail": "assets/clothes/hair/double-dutch-braids-thumbnail.png",
+      "position": {
+        "x": -7,
+        "y": -366,
+        "scale": 47
+      }
+    },
+    {
+      "id": "hair-pink-bow-pigtails",
+      "name": "Pink Bow Pigtails",
+      "category": "Hair",
+      "slot": "hair",
+      "image": "assets/clothes/hair/pink-bow-pigtails.png",
+      "thumbnail": "assets/clothes/hair/pink-bow-pigtails-thumbnail.png",
+      "position": {
+        "x": -4,
+        "y": -375,
+        "scale": 49
+      }
+    },
+    {
+      "id": "hair-layered-shag",
+      "name": "Layered Shag",
+      "category": "Hair",
+      "slot": "hair",
+      "image": "assets/clothes/hair/layered-shag.png",
+      "thumbnail": "assets/clothes/hair/layered-shag-thumbnail.png",
+      "position": {
+        "x": 0,
+        "y": -483,
+        "scale": 48
+      }
+    },
+    {
+      "id": "hair-bubble-pigtails",
+      "name": "Bubble Pigtails",
+      "category": "Hair",
+      "slot": "hair",
+      "image": "assets/clothes/hair/bubble-pigtails.png",
+      "thumbnail": "assets/clothes/hair/bubble-pigtails-thumbnail.png",
+      "position": {
+        "x": -4,
+        "y": -442,
+        "scale": 51
+      }
+    }
+  ]
+}

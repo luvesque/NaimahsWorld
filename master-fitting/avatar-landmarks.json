@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "canvas": {
+    "width": 1024,
+    "height": 1536,
+    "origin": "top-left",
+    "units": "pixels"
+  },
+  "orientation": "right and left refer to the avatar, not the viewer",
+  "measurement_status": "initial manually estimated landmarks; refine using the included fit editor",
+  "landmarks": {
+    "head": {
+      "scalp_top": [
+        505,
+        84
+      ],
+      "scalp_left": [
+        351,
+        232
+      ],
+      "scalp_right": [
+        660,
+        232
+      ],
+      "right_ear": [
+        337,
+        333
+      ],
+      "left_ear": [
+        687,
+        321
+      ],
+      "chin": [
+        508,
+        468
+      ],
+      "right_temple": [
+        374,
+        265
+      ],
+      "left_temple": [
+        635,
+        265
+      ],
+      "forehead_center": [
+        508,
+        219
+      ]
+    },
+    "neck": {
+      "right_neck_base": [
+        452,
+        505
+      ],
+      "left_neck_base": [
+        565,
+        505
+      ],
+      "neck_center": [
+        508,
+        493
+      ]
+    },
+    "shoulders": {
+      "right_shoulder_tip": [
+        356,
+        538
+      ],
+      "left_shoulder_tip": [
+        660,
+        538
+      ],
+      "right_shoulder_inner": [
+        414,
+        515
+      ],
+      "left_shoulder_inner": [
+        608,
+        515
+      ],
+      "right_armpit": [
+        387,
+        652
+      ],
+      "left_armpit": [
+        636,
+        652
+      ]
+    },
+    "arms": {
+      "right_elbow_outer": [
+        277,
+        727
+      ],
+      "right_elbow_inner": [
+        336,
+        797
+      ],
+      "left_elbow_inner": [
+        681,
+        790
+      ],
+      "left_elbow_outer": [
+        749,
+        743
+      ],
+      "right_wrist_outer": [
+        166,
+        936
+      ],
+      "right_wrist_inner": [
+        213,
+        941
+      ],
+      "left_wrist_inner": [
+        812,
+        940
+      ],
+      "left_wrist_outer": [
+        858,
+        936
+      ],
+      "right_hand_tip": [
+        185,
+        1025
+      ],
+      "left_hand_tip": [
+        837,
+        1024
+      ]
+    },
+    "chest": {
+      "right_chest_edge": [
+        380,
+        634
+      ],
+      "left_chest_edge": [
+        645,
+        634
+      ],
+      "chest_center": [
+        511,
+        646
+      ]
+    },
+    "waist": {
+      "right_waist": [
+        356,
+        849
+      ],
+      "left_waist": [
+        665,
+        849
+      ],
+      "waist_center": [
+        510,
+        849
+      ]
+    },
+    "hips": {
+      "right_hip_outer": [
+        347,
+        904
+      ],
+      "left_hip_outer": [
+        678,
+        904
+      ],
+      "hip_center": [
+        510,
+        905
+      ],
+      "crotch": [
+        511,
+        962
+      ]
+    },
+    "legs": {
+      "right_thigh_outer": [
+        352,
+        1045
+      ],
+      "right_thigh_inner": [
+        492,
+        1050
+      ],
+      "left_thigh_inner": [
+        529,
+        1049
+      ],
+      "left_thigh_outer": [
+        664,
+        1049
+      ],
+      "right_knee_outer": [
+        359,
+        1161
+      ],
+      "right_knee_inner": [
+        474,
+        1161
+      ],
+      "left_knee_inner": [
+        552,
+        1161
+      ],
+      "left_knee_outer": [
+        666,
+        1161
+      ],
+      "right_calf_outer": [
+        345,
+        1263
+      ],
+      "right_calf_inner": [
+        452,
+        1263
+      ],
+      "left_calf_inner": [
+        571,
+        1263
+      ],
+      "left_calf_outer": [
+        679,
+        1263
+      ],
+      "right_ankle_outer": [
+        357,
+        1370
+      ],
+      "right_ankle_inner": [
+        442,
+        1371
+      ],
+      "left_ankle_inner": [
+        574,
+        1371
+      ],
+      "left_ankle_outer": [
+        659,
+        1370
+      ]
+    },
+    "feet": {
+      "right_heel": [
+        389,
+        1401
+      ],
+      "left_heel": [
+        625,
+        1401
+      ],
+      "right_toe_tip": [
+        397,
+        1481
+      ],
+      "left_toe_tip": [
+        619,
+        1481
+      ],
+      "right_foot_outer": [
+        330,
+        1462
+      ],
+      "right_foot_inner": [
+        462,
+        1462
+      ],
+      "left_foot_inner": [
+        561,
+        1462
+      ],
+      "left_foot_outer": [
+        693,
+        1462
+      ]
+    }
+  },
+  "layers_recommended": [
+    "back_hair",
+    "avatar",
+    "garment_back",
+    "tops_bottoms_dresses",
+    "shoes",
+    "garment_front",
+    "front_hair",
+    "jewelry_accessories"
+  ],
+  "notes": [
+    "Use same 1024x1536 transparent canvas for every overlay",
+    "Original pink shirt and shorts are baked into avatar; masks or alternate clean base needed to hide them reliably",
+    "Landmarks alone do not ensure accurate fit: validate edges, occlusion and garment artwork."
+  ]
+}
